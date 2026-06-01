@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-agreement-divorce"
+  short_description: "Divorce agreement structure and execution risk review"
+  default_prompt: "Use $marry-agreement-divorce to structure and risk-check a divorce agreement."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-child-custody"
+  short_description: "Custody, support, visitation, child safety analysis"
+  default_prompt: "Use $marry-child-custody to analyze custody, support, and visitation issues."

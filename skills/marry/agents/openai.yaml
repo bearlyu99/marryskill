@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry"
+  short_description: "婚姻家事法律问题主入口，负责分诊风险并路由到专项工具"
+  default_prompt: "Use $marry to route my marriage-law question to the right specialist skill."

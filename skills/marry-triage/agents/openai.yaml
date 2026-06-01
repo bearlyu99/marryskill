@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-triage"
+  short_description: "Family-law triage for safety, assets, children, debt"
+  default_prompt: "Use $marry-triage to classify this marriage-law situation and choose the next specialist skill."

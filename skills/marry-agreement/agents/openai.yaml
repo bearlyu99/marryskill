@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-agreement"
+  short_description: "Premarital and marital agreement risk review"
+  default_prompt: "Use $marry-agreement to review a premarital or marital agreement structure."

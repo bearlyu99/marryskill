@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-evidence"
+  short_description: "Family-law evidence matrix and lawful collection"
+  default_prompt: "Use $marry-evidence to build a lawful evidence matrix for a family-law dispute."

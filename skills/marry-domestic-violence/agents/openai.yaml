@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-domestic-violence"
+  short_description: "Domestic violence safety and protection order prep"
+  default_prompt: "Use $marry-domestic-violence to handle a domestic violence safety and protection-order issue."

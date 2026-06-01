@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-premarital"
+  short_description: "Premarital risk audit for assets, agreements, evidence"
+  default_prompt: "Use $marry-premarital to audit premarital legal risks and preparation steps."

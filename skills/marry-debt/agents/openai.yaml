@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-debt"
+  short_description: "Marital debt, guarantee, business loan risk analysis"
+  default_prompt: "Use $marry-debt to analyze marital debt responsibility and evidence gaps."

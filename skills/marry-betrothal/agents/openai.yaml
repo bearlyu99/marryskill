@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-betrothal"
+  short_description: "Betrothal gifts, dowry disputes, refund evidence"
+  default_prompt: "Use $marry-betrothal to analyze a betrothal gift or dowry dispute."

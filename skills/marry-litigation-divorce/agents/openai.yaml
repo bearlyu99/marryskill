@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-litigation-divorce"
+  short_description: "Contested divorce path, evidence, lawyer brief"
+  default_prompt: "Use $marry-litigation-divorce to prepare a contested divorce litigation path."

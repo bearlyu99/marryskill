@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-property"
+  short_description: "Marital property, housing, equity, asset evidence"
+  default_prompt: "Use $marry-property to map marital assets and property division risks."

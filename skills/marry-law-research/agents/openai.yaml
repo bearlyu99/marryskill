@@ -1,0 +1,4 @@
+interface:
+  display_name: "marry-law-research"
+  short_description: "Family-law source verification and knowledge gap fill"
+  default_prompt: "Use $marry-law-research to verify current family-law sources and fill knowledge gaps."
